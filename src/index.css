@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+
+/* Thin custom scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* Highlight animation for search matches */
+@keyframes pulse-highlight {
+  0%, 100% { background-color: rgba(250, 204, 21, 0.25); }
+  50% { background-color: rgba(250, 204, 21, 0.5); }
+}
+.search-highlight { animation: pulse-highlight 1.5s ease-in-out 2; }
